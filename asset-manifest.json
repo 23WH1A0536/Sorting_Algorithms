@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Sorting_Algorithms/static/css/main.9577e928.css",
+    "main.js": "/Sorting_Algorithms/static/js/main.e5d9bc2c.js",
+    "index.html": "/Sorting_Algorithms/index.html",
+    "main.9577e928.css.map": "/Sorting_Algorithms/static/css/main.9577e928.css.map",
+    "main.e5d9bc2c.js.map": "/Sorting_Algorithms/static/js/main.e5d9bc2c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9577e928.css",
+    "static/js/main.e5d9bc2c.js"
+  ]
+}
