@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #e5e7eb;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}
